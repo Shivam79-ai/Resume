@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>[YOUR NAME] - Resume</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+  line-height: 1.6;
+}
+
+header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(15, 23, 42, 0.9);
+  backdrop-filter: blur(10px);
+  z-index: 1000;
+}
+
+nav {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+nav a {
+  color: #38bdf8;
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+section {
+  padding: 100px 20px;
+  max-width: 1100px;
+  margin: auto;
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease;
+}
+
+section.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* HERO */
+#hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+#hero h1 {
+  font-size: 3rem;
+  color: #38bdf8;
+}
+
+#hero h2 {
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+#hero p {
+  max-width: 600px;
+}
+
+/* ABOUT */
+#about p {
+  max-width: 700px;
+}
+
+/* SKILLS */
+.skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.skill {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.skill span {
+  display: block;
+  margin-bottom: 5px;
+}
+
+.bar {
+  height: 8px;
+  background: #334155;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.bar div {
+  height: 100%;
+  background: #38bdf8;
+  width: 70%;
+}
+
+/* TIMELINE */
+.timeline {
+  position: relative;
+  padding-left: 20px;
+  border-left: 2px solid #38bdf8;
+}
+
+.timeline-item {
+  margin-bottom: 20px;
+}
+
+.timeline-item h3 {
+  color: #38bdf8;
+}
+
+/* PROJECTS */
+.projects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* EDUCATION */
+.edu-item {
+  margin-bottom: 15px;
+}
+
+/* CONTACT */
+#contact a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+  #hero h1 {
+    font-size: 2.2rem;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <strong>[YOUR NAME]</strong>
+    <div>
+      <a href="#hero">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</header>
+
+<section id="hero">
+  <h1>[YOUR NAME]</h1>
+  <h2>[YOUR JOB TITLE]</h2>
+  <p>[SHORT INTRO ABOUT YOU GOES HERE]</p>
+</section>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>[WRITE ABOUT YOURSELF HERE]</p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <div class="skill">
+      <span>[SKILL 1]</span>
+      <div class="bar"><div style="width:80%"></div></div>
+    </div>
+    <div class="skill">
+      <span>[SKILL 2]</span>
+      <div class="bar"><div style="width:70%"></div></div>
+    </div>
+    <div class="skill">
+      <span>[SKILL 3]</span>
+      <div class="bar"><div style="width:60%"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <h2>Work Experience</h2>
+  <div class="timeline">
+    <div class="timeline-item">
+      <h3>[JOB TITLE]</h3>
+      <p>[COMPANY NAME] — [YEAR]</p>
+      <p>[JOB DESCRIPTION]</p>
+    </div>
+    <div class="timeline-item">
+      <h3>[JOB TITLE]</h3>
+      <p>[COMPANY NAME] — [YEAR]</p>
+      <p>[JOB DESCRIPTION]</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>[PROJECT NAME]</h3>
+      <p>[PROJECT DESCRIPTION]</p>
+    </div>
+    <div class="card">
+      <h3>[PROJECT NAME]</h3>
+      <p>[PROJECT DESCRIPTION]</p>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="edu-item">
+    <strong>[DEGREE]</strong> — [INSTITUTION] ([YEAR])
+  </div>
+  <div class="edu-item">
+    <strong>[DEGREE]</strong> — [INSTITUTION] ([YEAR])
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: <a href="mailto:[YOUR EMAIL]">[YOUR EMAIL]</a></p>
+  <p>
+    <a href="[YOUR LINKEDIN URL]">LinkedIn</a> |
+    <a href="[YOUR GITHUB URL]">GitHub</a> |
+    <a href="[YOUR TWITTER URL]">Twitter</a>
+  </p>
+</section>
+
+<footer>
+  © [YEAR] [YOUR NAME]
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if(entry.isIntersecting){
+      entry.target.classList.add("show");
+    }
+  });
+}, { threshold: 0.2 });
+
+sections.forEach(section => observer.observe(section));
+</script>
+
+</body>
+</html>
